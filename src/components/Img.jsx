@@ -1,6 +1,7 @@
 import { useState } from 'react'
 export default function Img({ src, alt, className = '' }) {
   const [ok, setOk] = useState(true)
+<<<<<<< HEAD
   if (!ok) return (
     <div className={`img-fallback ${className}`} role="img" aria-label={alt}>
       <svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -10,4 +11,8 @@ export default function Img({ src, alt, className = '' }) {
       <small>{alt}</small>
     </div>)
   return <img className={className} src={`/images/${src}`} alt={alt} loading="lazy" decoding="async" onError={() => setOk(false)} />
+=======
+  if (!ok) return <div className={`img-fallback ${className}`} role="img" aria-label={alt}><span>{alt}</span></div>
+  return <img className={className} src={`/images/${src}`} alt={alt} loading="lazy" onError={() => setOk(false)} />
+>>>>>>> c62c781143ea636a6540f609dc899cf852313d47
 }

@@ -10,7 +10,11 @@ import Footer from './components/Footer.jsx'
 export default function App() {
   useEffect(() => {
     const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.12 })
+<<<<<<< HEAD
     document.querySelectorAll('.card,.gi,.ci,.about > *,h2').forEach(el => { el.classList.add('reveal'); io.observe(el) })
+=======
+    document.querySelectorAll('.card,.g,.ci,.about > *,h2').forEach(el => { el.classList.add('reveal'); io.observe(el) })
+>>>>>>> c62c781143ea636a6540f609dc899cf852313d47
     return () => io.disconnect()
   }, [])
   return (<><Header /><main><Hero /><Menu /><About /><Gallery /><Cta /><Contact /></main><Footer /></>)
